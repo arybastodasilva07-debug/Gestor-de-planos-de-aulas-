@@ -1,0 +1,44 @@
+PROGRAMA DE MATEMÁTICA - 6ª CLASSE
+
+APRESENTAÇÃO
+A Matemática na 6ª classe visa consolidar o raciocínio lógico e a aplicação de conhecimentos em situações do quotidiano. O programa introduz a propriedade distributiva, critérios de divisibilidade, operações complexas com fracções, geometria de poliedros, proporcionalidade directa e estatística avançada.
+
+INTRODUÇÃO À DISCIPLINA
+A disciplina foca no desenvolvimento do poder matemático: explorar, conjecturar e raciocinar logicamente. O processo de ensino-aprendizagem deve ser centrado no aluno, promovendo a comunicação e a resolução de problemas através de conceitos, formas e procedimentos matemáticos sólidos.
+
+OBJECTIVOS GERAIS NA 6ª CLASSE
+- Aplicar a propriedade distributiva da multiplicação.
+- Conhecer e aplicar critérios de divisibilidade.
+- Realizar operações de adição, subtracção, multiplicação e divisão com fracções.
+- Conhecer quadriláteros, poliedros e suas planificações.
+- Compreender a bissectriz de um ângulo e sua construção.
+- Calcular áreas (círculo, triângulo, paralelogramo) e volumes (cilindro, cubo, paralelepípedo).
+- Aplicar a proporcionalidade directa e resolver problemas de percentagem.
+- Calcular moda, mediana e média aritmética de conjuntos de dados.
+
+PLANO TEMÁTICO
+Tema 1: Números e Operações (1º e 2º Trimestres)
+Tema 2: Geometria (2º Trimestre)
+Tema 3: Proporcionalidade (3º Trimestre)
+Tema 4: Estatística (3º Trimestre)
+
+CONTEÚDOS DETALHADOS
+TEMA 1: NÚMEROS E OPERAÇÕES
+- Multiplicação: Inteiros por decimais; decimais por decimais; multiplicação por 10, 100 e 1000.
+- Divisibilidade: Divisores e múltiplos; números primos e compostos; critérios de divisibilidade (2, 3 e 5); decomposição em factores primos; M.D.C. e M.M.C.
+- Fracções: Simplificação e ampliação; fracções equivalentes; adição e subtracção com denominadores diferentes; multiplicação e divisão de fracções; recíproco de uma fracção; fracções decimais.
+
+TEMA 2: GEOMETRIA
+- Rectas e Linhas: Paralelas e perpendiculares (noção e construção); posições relativas entre ponto e recta; circunferência e círculo.
+- Ângulos e Polígonos: Noção, medição, construção e classificação de ângulos; bissectriz de um ângulo; classificação de polígonos e paralelogramos.
+- Poliedros: Prismas, cubos e pirâmides (elementos, propriedades e planificações).
+- Áreas e Volumes: Área do círculo, triângulo e paralelogramo; Volume do cilindro, paralelepípedo e cubo; Relação entre unidades de capacidade, volume, agrárias e superfície.
+
+TEMA 3: PROPORCIONALIDADE
+- Sucessões: Proporcionalidade directa e inversa; constante de proporcionalidade; representação gráfica em sistema de coordenadas rectangulares (abcissa e ordenada).
+- Proporções e Percentagens: Termos de uma proporção; identidade fundamental; cálculo de valor percentual; conversão de fracções em percentagens; gráficos circulares; escalas.
+
+TEMA 4: ESTATÍSTICA
+- Organização: Recolha de dados; tabelas de frequência; gráficos de barras e pictogramas.
+- Medidas de Tendência Central: Média aritmética, moda e mediana.
+- Grandezas: Relações entre comprimento, peso/massa, capacidade, tempo e dinheiro (valores faciais da moeda angolana).

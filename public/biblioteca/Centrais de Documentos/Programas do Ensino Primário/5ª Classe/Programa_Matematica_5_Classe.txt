@@ -1,0 +1,43 @@
+PROGRAMA DE MATEMÁTICA - 5ª CLASSE
+
+APRESENTAÇÃO
+A Matemática na 5ª classe aprofunda o domínio de raciocínios e a utilização de conhecimentos em situações complexas. O currículo introduz a classe dos milhões, o estudo sistemático de fracções, a geometria de ângulos e poliedros, e as medidas de tendência central em estatística.
+
+INTRODUÇÃO À DISCIPLINA
+A disciplina foca no desenvolvimento do poder matemático: explorar, conjecturar e raciocinar logicamente. O processo deve estar centrado no aluno como participante activo na construção de conhecimentos sólidos de conceitos e procedimentos.
+
+OBJECTIVOS GERAIS NA 5ª CLASSE
+- Conhecer prismas, triângulos, quadriláteros, pentágonos e hexágonos.
+- Compreender os sólidos geométricos e suas planificações.
+- Aplicar procedimentos para medição e construção de ângulos.
+- Conhecer as ordens e classes do sistema de numeração decimal até milhões.
+- Aplicar propriedades da adição e multiplicação.
+- Compreender o conceito de fracção e números racionais absolutos.
+- Conhecer o procedimento para recolha, organização e interpretação de dados estatísticos.
+
+PLANO TEMÁTICO
+Tema 1: Números e Operações (Distribuído pelos 3 trimestres)
+Tema 2: Geometria (Distribuído pelos 3 trimestres)
+Tema 3: Estatística (3º Trimestre)
+
+CONTEÚDOS DETALHADOS
+TEMA 1: NÚMEROS E OPERAÇÕES
+- Números Inteiros e Decimais: Ordens e classes até milhões; valor posicional; leitura e escrita; representação na semi-recta.
+- Operações: Adição e subtracção (identidade fundamental, expressões numéricas); Multiplicação e Divisão (tabuadas, algoritmos, potências de expoente natural).
+- Propriedades: Comutativa, associativa e distributiva.
+- Números Racionais Absolutos: Conceito de fracção; leitura, escrita e representação gráfica; comparação, adição e subtracção de fracções de igual denominador; ampliação e simplificação; fracções decimais.
+
+TEMA 2: GEOMETRIA
+- Rectas e Linhas: Paralelas e perpendiculares (construção); semi-recta e segmento de recta; circunferência e círculo (elementos: centro, raio, corda, diâmetro).
+- Ângulos: Noção, medição de amplitude, construção e classificação.
+- Polígonos: Noção e classificação; paralelogramos.
+- Poliedros: Prismas, cubos e pirâmides (elementos, propriedades e planificações).
+- Medidas: Perímetro de polígonos e circunferência; Área do rectângulo e quadrado; Volume do paralelepípedo e cubo.
+
+TEMA 3: ESTATÍSTICA
+- Organização de Dados: Recolha de dados; noção de frequência; tabelas de frequência.
+- Representação: Gráficos de barras e pictogramas.
+- Tendência Central: Média aritmética, moda e mediana; resolução de problemas.
+
+ORIENTAÇÕES METODOLÓGICAS
+O programa recomenda a distribuição transversal dos conteúdos. O professor deve organizar os meios para criar um ambiente favorável, utilizando instrumentos como régua, esquadro, compasso e transferidor, além de promover o cálculo mental e a resolução de problemas.

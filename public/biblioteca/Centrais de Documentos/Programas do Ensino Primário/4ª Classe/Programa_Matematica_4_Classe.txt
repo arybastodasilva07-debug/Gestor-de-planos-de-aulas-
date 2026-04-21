@@ -1,0 +1,45 @@
+PROGRAMA DE MATEMÁTICA - 4ª CLASSE
+
+APRESENTAÇÃO
+A Matemática na 4ª classe introduz conceitos fundamentais como o estudo de ângulos e a classe dos milhões. O currículo visa consolidar o raciocínio lógico e a aplicação prática em situações do dia-a-dia, preparando o aluno para desafios matemáticos mais complexos.
+
+INTRODUÇÃO À DISCIPLINA
+A disciplina foca no desenvolvimento do poder matemático: explorar, conjecturar e raciocinar logicamente. O processo de ensino-aprendizagem deve ser centrado no aluno, promovendo a comunicação e a resolução de problemas.
+
+OBJECTIVOS GERAIS NA 4ª CLASSE
+- Conhecer no espaço as relações entre os objectos.
+- Conhecer os sólidos geométricos e suas propriedades.
+- Compreender o conceito de ângulos, sua medição e construção.
+- Conhecer os números até à classe dos milhões.
+- Compreender os procedimentos de operações com números inteiros e decimais.
+- Relacionar grandezas e medidas, incluindo medidas de superfície (área).
+- Conhecer o sistema monetário e relações temporais.
+
+PLANO TEMÁTICO
+Tema 1: Geometria (Distribuído pelos 3 trimestres)
+Tema 2: Números e Operações (Distribuído pelos 3 trimestres)
+Tema 3: Grandezas e Medidas (Distribuído pelos 3 trimestres)
+
+CONTEÚDOS DETALHADOS
+TEMA 1: GEOMETRIA
+- Sólidos Geométricos: Pirâmide e cone (propriedades e identificação); Cubo, paralelepípedo, cilindro e esfera.
+- Quadriláteros: Trapézio, paralelogramo e losango.
+- Rectas e Circunferência: Semi-recta, segmento de recta; Elementos da circunferência (centro, raio, corda e diâmetro).
+- Ângulos: Noção de ângulo, medição de amplitude, construção e classificação de ângulos.
+
+TEMA 2: NÚMEROS E OPERAÇÕES
+- Números até Milhões: Leitura e escrita (extensão e compressão); Ordens e classes; Composição e decomposição.
+- Numeração Romana: Identificação e leitura.
+- Operações com Inteiros: Algoritmos de adição e subtracção; Multiplicação por números com mais de 2 algarismos; Divisão por números até dois algarismos.
+- Propriedades: Comutativa, associativa e distributiva.
+- Números Decimais: Algoritmos de adição, subtracção, multiplicação e divisão; Multiplicação por 10, 100 e 1000.
+
+TEMA 3: GRANDEZAS E MEDIDAS
+- Comprimento: Metro (múltiplos e submúltiplos); Perímetro de polígonos (rectângulo, quadrado, triângulo).
+- Capacidade e Peso: Litro e Quilograma (múltiplos e submúltiplos).
+- Superfície: Unidade principal (m2); Fórmulas e cálculo de área do rectângulo e do quadrado.
+- Tempo: Transformações de unidades; Leitura de horas em relógios.
+- Dinheiro: Sistema monetário angolano (Kwanza); Valores até 5000 Kz; Leitura e escrita de valores monetários até milhões.
+
+ORIENTAÇÕES METODOLÓGICAS
+O programa sugere uma abordagem transversal, integrando geometria, grandezas e números em cada trimestre para facilitar a compreensão global e a interligação com a realidade prática do aluno.

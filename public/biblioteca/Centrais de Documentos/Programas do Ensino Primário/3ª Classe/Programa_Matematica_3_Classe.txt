@@ -1,0 +1,46 @@
+PROGRAMA DE MATEMÁTICA - 3ª CLASSE
+
+APRESENTAÇÃO
+A Matemática é uma componente imprescindível na formação do homem, permitindo dominar raciocínios e utilizar conhecimentos em diversas situações. O currículo da 3ª classe avança na complexidade, consolidando bases de geometria, aritmética e medição.
+
+INTRODUÇÃO À DISCIPLINA
+A disciplina foca no desenvolvimento do poder matemático: explorar, conjecturar e raciocinar logicamente. O processo deve estar centrado no aluno como participante activo na construção de significados.
+
+OBJECTIVOS GERAIS NA 3ª CLASSE
+- Conhecer no espaço as relações entre os objectos.
+- Conhecer sólidos geométricos e superfícies planas/curvas.
+- Compreender o conceito de grandezas e medidas.
+- Conhecer relações temporais e dias da semana.
+- Conhecer a moeda angolana.
+- Conhecer os números até 10 000.
+- Compreender procedimentos de adição, subtracção, multiplicação e divisão.
+- Compreender a noção de números decimais.
+
+PLANO TEMÁTICO
+Tema 1: Geometria (Distribuído pelos 3 trimestres)
+Tema 2: Números e Operações (Distribuído pelos 3 trimestres)
+Tema 3: Grandezas e Medidas (Distribuído pelos 3 trimestres)
+
+CONTEÚDOS DETALHADOS
+TEMA 1: GEOMETRIA
+- Sólidos Geométricos: Cubo, paralelepípedo, cilindro, cone e esfera; reconhecimento em modelos e objectos reais.
+- Quadriláteros: Trapézio, paralelogramo e losango.
+- Rectas e Linhas: Noção de recta, rectas paralelas e concorrentes, segmento de recta.
+- Circunferência: Conceito e traçado com compasso; diferença entre circunferência e círculo.
+- Simetria: Figuras simétricas por dobragem e recorte.
+
+TEMA 2: NÚMEROS E OPERAÇÕES
+- Números até 10 000: Leitura, escrita, composição e decomposição em ordens e classes; tabela de posição decimal.
+- Operações com Inteiros: Algoritmos de adição e subtracção (com e sem transporte/empréstimo); Propriedade comutativa.
+- Multiplicação e Divisão: Tabuadas (2, 3, 4, 5, 8, 9, 10); algoritmo da multiplicação por 2 algarismos; divisão por 1 algarismo.
+- Números Decimais: Conceito, leitura e escrita até 3 casas decimais (décima, centésima, milésima); adição, subtracção e multiplicação por 10, 100 e 1000.
+- Partes do Todo: Noções de dobro, triplo, metade e terça parte.
+
+TEMA 3: GRANDEZAS E MEDIDAS
+- Comprimento: Metro, múltiplos e submúltiplos; cálculo de perímetro de polígonos.
+- Capacidade e Peso: Litro e Quilograma (múltiplos e submúltiplos).
+- Tempo: Dia, hora, minuto e segundo; transformações e leitura em relógio de ponteiros.
+- Dinheiro: Sistema monetário angolano; valores faciais até 5000 Kz; resolução de problemas de compra e venda.
+
+ORIENTAÇÕES METODOLÓGICAS
+O programa mantém a transversalidade. Recomenda-se o uso de régua, esquadro e compasso para geometria, e a aplicação constante de cálculo mental e resolução de problemas contextualizados com a realidade do aluno.
